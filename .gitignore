@@ -38,3 +38,6 @@ docs/post-linkedin.md
 
 # Cobertura de testes
 coverage/
+
+# Documentação interna: não versionar
+docs/
